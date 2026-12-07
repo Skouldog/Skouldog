@@ -4,7 +4,7 @@ Computer Science student (BSc, University of Bern), currently on exchange at Kyo
 I'm most interested in **high-performance computing**: making code run fast on GPUs.
 Graduating in February 2028.
 
-**Winner of the inpeek AI Hackathon 2026** (Bern, August 2026, five teams): together with two
+**[Winner of the inpeek AI Hackathon 2026](https://www.linkedin.com/posts/inpeek-ag_aihackathon-agenticai-rag-activity-7495487140232089600-s1jZ)** (Bern, August 2026, five teams): together with two
 friends, I built an AI agent that reads tender documents, pulls out the requirements and drafts
 the answers from the company's own data.
 
